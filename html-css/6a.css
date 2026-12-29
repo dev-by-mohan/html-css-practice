@@ -1,0 +1,32 @@
+.main{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap:10px;
+}
+.a{
+    display: inline-block;
+}
+.b{
+    display: inline-block;
+}
+.c{
+    display: inline-block;
+}
+.p1,.p2,.p3{
+    width:100%;
+}
+
+.pr1,.pr2,.pr3{
+    border-radius: 50px;
+    width:100%;
+}
+.x,.y,.z{
+    width:70x;
+    display: inline-block;
+}
+.c1,.c2,.c3{
+    display: inline-block;
+    width:70xp;
+    vertical-align: top;
+    padding-top:10px;
+}
